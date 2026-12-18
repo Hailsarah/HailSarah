@@ -16,7 +16,7 @@ I'm currently a data specialist with a growing interest in analytics engineering
 ## Featured projects
 
 **⭐ Analytics Engineering**
-- [Auto Leasing](https://github.com/Hailsarah/analytics_engineering-auto-leasing-project): an end-to-end analytics engineering project
+- [Auto Leasing](h[ttps://github.com/Hailsarah/analytics_engineering-auto-leasing-project](https://github.com/Hailsarah/analytics_engineering-auto-leasing-project-)): an end-to-end analytics engineering project
 
 **Data modeling and SQL**
 - [Build a Relational Database](https://github.com/Hailsarah/build-relational-db)
