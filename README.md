@@ -11,7 +11,7 @@ I'm currently a data specialist with a growing interest in analytics engineering
 - **Data modeling:** designing relational schemas and transforming raw tables into clean, structured models
 - **SQL:** PostgreSQL, T-SQL, MySQL, and Oracle
 - **Analysis and scripting:** Python and R, with Jupyter Notebook
-- **Business focus:** turning questions about customers, products, and payments into clear metrics
+
 
 ## Featured projects
 
